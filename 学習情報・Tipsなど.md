@@ -17,6 +17,10 @@
 Android開発のためのプログラミング言語。  
 Jinsもあまり詳しくない。  
 
+### Android Studio
+ここのサンプルアプリを動かしてみる
+https://akira-watson.com/android/helloworld.html
+
 ### Jetpack Compose
 AndroidアプリのUIを実装する方法のひとつ。  
 方法はいろいろあるけど、Composeを使ってUIを実装したい。  
