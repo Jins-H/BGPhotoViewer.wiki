@@ -18,7 +18,7 @@ Android開発のためのプログラミング言語。
 Jinsもあまり詳しくない。  
 
 ### Android Studio
-ここのサンプルアプリを動かしてみる
+ここのサンプルアプリを動かしてみる  
 https://akira-watson.com/android/helloworld.html
 
 ### Jetpack Compose
